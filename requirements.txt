@@ -1,0 +1,13 @@
+streamlit
+requests
+beautifulsoup4
+markdownify
+nest_asyncio
+crawl4ai
+langchain
+transformers
+torch
+sentencepiece
+pyngrok
+psutil
+sentence-transformers
